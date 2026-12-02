@@ -1,0 +1,61 @@
+<misterromdescription>
+    <name>Warriors of Fate (USA 921031)</name>
+    <setname>wofu</setname>
+    <rbf>wof_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1992</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>3</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>USA</region>
+    <platform>Capcom CP System Hardware</platform>
+    <category>Beat &apos;Em Up</category>
+    <catver>Fighter / 2.5D</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,R" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="wofu.zip|wof.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="tk2u_23c.8f" crc="29b89c12"/>
+        <part name="tk2u_22c.7f" crc="f5af4774"/>
+
+        <!-- audiocpu - starts at 0x100000 -->
+        <part name="tk2_qa.5k" crc="c9183a0d"/>
+
+        <!-- qsound - starts at 0x120000 -->
+        <part name="tk2-q1.1k" crc="611268cf"/>
+        <part name="tk2-q2.2k" crc="20f55ca9"/>
+        <part name="tk2-q3.3k" crc="bfcf6f52"/>
+        <part name="tk2-q4.4k" crc="36642e88"/>
+
+        <!-- gfx - starts at 0x320000 -->
+        <interleave output="64">
+            <part name="tk2-1m.3a" crc="0d9cb9bf" map="00000021"/>
+            <part name="tk2-3m.5a" crc="45227027" map="00002100"/>
+            <part name="tk2-2m.4a" crc="c5ca2460" map="00210000"/>
+            <part name="tk2-4m.6a" crc="e349551c" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="tk2-5m.7a"  crc="291f0f0b" map="00000021"/>
+            <part name="tk2-7m.9a"  crc="3edeb949" map="00002100"/>
+            <part name="tk2-6m.8a"  crc="1abd14d6" map="00210000"/>
+            <part name="tk2-8m.10a" crc="b27948e3" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x720000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x722000 bytes - 7304 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

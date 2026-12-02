@@ -1,0 +1,73 @@
+<misterromdescription>
+    <name>Muscle Bomber: The Body Explosion (Japan 930713)</name>
+    <setname>mbomberj</setname>
+    <rbf>slammast_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1993</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>4</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System Hardware</platform>
+    <category>Sports</category>
+    <catver>Sports / Wrestling</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,Pin,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,R" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="mbomberj.zip|slammast.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="mbj_23e.8f" crc="0d06036a"/>
+        <part name="mbj_22b.7f" crc="acd38478"/>
+        <part name="mbj_21a.6f" crc="d5007b05"/>
+        <part name="mbj_20a.5f" crc="aeb557b0"/>
+
+        <!-- audiocpu - starts at 0x200000 -->
+        <part name="mb_qa.5k" crc="e21a03c4"/>
+
+        <!-- qsound - starts at 0x220000 -->
+        <part name="mb-q1.1k" crc="0630c3ce"/>
+        <part name="mb-q2.2k" crc="354f9c21"/>
+        <part name="mb-q3.3k" crc="7838487c"/>
+        <part name="mb-q4.4k" crc="ab66e087"/>
+        <part name="mb-q5.1m" crc="c789fef2"/>
+        <part name="mb-q6.2m" crc="ecb81b61"/>
+        <part name="mb-q7.3m" crc="041e49ba"/>
+        <part name="mb-q8.4m" crc="59fe702a"/>
+
+        <!-- gfx - starts at 0x620000 -->
+        <interleave output="64">
+            <part name="mb_01.3a" crc="a53b1c81" map="00000021"/>
+            <part name="mb_02.4a" crc="23fe10f6" map="00002100"/>
+            <part name="mb_03.5a" crc="cb866c2f" map="00210000"/>
+            <part name="mb_04.6a" crc="c9143e75" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="mb_05.7a"  crc="506b9dc9" map="00000021"/>
+            <part name="mb_06.8a"  crc="aff8c2fb" map="00002100"/>
+            <part name="mb_07.9a"  crc="b76c70e9" map="00210000"/>
+            <part name="mb_08.10a" crc="e60c9556" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="mb_10.3c" crc="97976ff5" map="00000021"/>
+            <part name="mb_11.4c" crc="b350a840" map="00002100"/>
+            <part name="mb_12.5c" crc="8fb94743" map="00210000"/>
+            <part name="mb_13.6c" crc="da810d5f" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0xc20000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0xc22000 bytes - 12424 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

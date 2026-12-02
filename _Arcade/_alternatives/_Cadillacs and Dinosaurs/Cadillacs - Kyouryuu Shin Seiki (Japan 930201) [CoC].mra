@@ -1,0 +1,62 @@
+<misterromdescription>
+    <name>Cadillacs: Kyouryuu Shin Seiki (Japan 930201)</name>
+    <setname>dinoj</setname>
+    <rbf>dino_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1993</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>3</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System Hardware</platform>
+    <category>Beat &apos;Em Up</category>
+    <catver>Fighter / 2.5D</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,R" count="6"/>
+
+    <rom index="1">
+        <part>03</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="dinoj.zip|dino.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="cdj_23a.8f" crc="5f3ece96"/>
+        <part name="cdj_22a.7f" crc="a0d8de29"/>
+        <part name="cdj_21a.6f" crc="66d23de2"/>
+
+        <!-- audiocpu - starts at 0x180000 -->
+        <part name="cd_q.5k" crc="605fdb0b"/>
+
+        <!-- qsound - starts at 0x1a0000 -->
+        <part name="cd-q1.1k" crc="60927775"/>
+        <part name="cd-q2.2k" crc="770f4c47"/>
+        <part name="cd-q3.3k" crc="2f273ffc"/>
+        <part name="cd-q4.4k" crc="2c67821d"/>
+
+        <!-- gfx - starts at 0x3a0000 -->
+        <interleave output="64">
+            <part name="cd_01.3a" crc="8da4f917" map="00000021"/>
+            <part name="cd_02.4a" crc="6c40f603" map="00002100"/>
+            <part name="cd_03.5a" crc="09c8fc2d" map="00210000"/>
+            <part name="cd_04.6a" crc="637ff38f" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="cd_05.7a"  crc="470befee" map="00000021"/>
+            <part name="cd_06.8a"  crc="22bfb7a3" map="00002100"/>
+            <part name="cd_07.9a"  crc="e7599ac4" map="00210000"/>
+            <part name="cd_08.10a" crc="211b4b15" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x7a0000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x7a2000 bytes - 7816 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>
