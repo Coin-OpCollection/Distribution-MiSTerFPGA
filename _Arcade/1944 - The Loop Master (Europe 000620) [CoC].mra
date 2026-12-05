@@ -1,0 +1,64 @@
+<misterromdescription>
+    <name>1944: The Loop Master (Europe 000620)</name>
+    <setname>1944</setname>
+    <rbf>1944_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>2000</year>
+    <manufacturer>Eighting / Raizing (Capcom license)</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Shooter</category>
+    <catver>Shooter / Flying Vertical</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Shoot,Bomb,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="1944.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="nffe.03" crc="7544b926"/>
+        <part name="nffe.04" crc="dba1c66e"/>
+        <part name="nffe.05" crc="d78d31d3"/>
+
+        <!-- audiocpu - starts at 0x180000 -->
+        <part name="nff.01" crc="d2e44318"/>
+
+        <!-- qsound - starts at 0x1A0000 -->
+        <interleave output="16">
+            <part name="nff.11m" crc="243e4e05" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="nff.12m" crc="4fcf1600" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x9A0000 -->
+        <interleave output="64">
+            <part name="nff.13m" crc="c9fca741" map="00000021"/>
+            <part name="nff.15m" crc="f809d898" map="00002100"/>
+            <part name="nff.17m" crc="15ba4507" map="00210000"/>
+            <part name="nff.19m" crc="3dd41b8c" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="nff.14m" crc="3fe3a54b" map="00000021"/>
+            <part name="nff.16m" crc="565cd231" map="00002100"/>
+            <part name="nff.18m" crc="63ca5988" map="00210000"/>
+            <part name="nff.20m" crc="21eb8f3b" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1DA0000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1DA2000 bytes - 30344 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>X-Men: Children of the Atom (Europe 950331)</name>
+    <setname>xmcota</setname>
+    <rbf>xmcota_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1994</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Light Punch,Middle Punch,Heavy Punch,Light Kick,Middle Kick,Heavy Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="xmcota.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="xmne.03f" crc="5a726d13"/>
+        <part name="xmne.04f" crc="06a83f3a"/>
+        <part name="xmne.05b" crc="87b0ed0f"/>
+        <part name="xmn.06a"  crc="1b86a328"/>
+        <part name="xmn.07a"  crc="2c142a44"/>
+        <part name="xmn.08a"  crc="f712d44f"/>
+        <part name="xmn.09a"  crc="9241cae8"/>
+        <part name="xmne.10b" crc="cb36b0a4"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="xmn.01a" crc="40f479ea"/>
+        <part name="xmn.02a" crc="39d9b5ad"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="xmn.11m" crc="c848a6bc" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="xmn.12m" crc="729c188f" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x840000 -->
+        <interleave output="64">
+            <part name="xmn.13m" crc="bf4df073" map="00000021"/>
+            <part name="xmn.15m" crc="4d7e4cef" map="00002100"/>
+            <part name="xmn.17m" crc="513eea17" map="00210000"/>
+            <part name="xmn.19m" crc="d23897fc" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="xmn.14m" crc="778237b7" map="00000021"/>
+            <part name="xmn.16m" crc="67b36948" map="00002100"/>
+            <part name="xmn.18m" crc="015a7c4c" map="00210000"/>
+            <part name="xmn.20m" crc="9dde2758" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x2840000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x2842000 bytes - 41224 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

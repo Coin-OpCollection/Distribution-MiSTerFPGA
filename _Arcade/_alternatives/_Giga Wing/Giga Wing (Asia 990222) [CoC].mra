@@ -1,0 +1,58 @@
+<misterromdescription>
+    <name>Giga Wing (Asia 990222)</name>
+    <setname>gigawinga</setname>
+    <rbf>gigawing_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1999</year>
+    <manufacturer>Takumi (Capcom license)</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Asia</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Shooter</category>
+    <catver>Shooter / Flying Vertical</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Main Shot,Force Bomb,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="gigawinga.zip|gigawing.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="ggwa.03a" crc="116f8837"/>
+        <part name="ggwa.04a" crc="e6e3f0c4"/>
+        <part name="ggwa.05a" crc="465e8ac9"/>
+
+        <!-- audiocpu - starts at 0x180000 -->
+        <part name="ggw.01" crc="4c6351d5"/>
+
+        <!-- qsound - starts at 0x1A0000 -->
+        <interleave output="16">
+            <part name="ggw.11m" crc="e172acf5" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="ggw.12m" crc="4bee4e8f" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x9A0000 -->
+        <interleave output="64">
+            <part name="ggw.13m" crc="105530a4" map="00000021"/>
+            <part name="ggw.15m" crc="9e774ab9" map="00002100"/>
+            <part name="ggw.17m" crc="466e0ba4" map="00210000"/>
+            <part name="ggw.19m" crc="840c8dea" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x19A0000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x19A2000 bytes - 26248 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

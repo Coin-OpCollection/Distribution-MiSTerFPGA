@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>Marvel Super Heroes (Japan 951117)</name>
+    <setname>mshj</setname>
+    <rbf>msh_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1995</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Light Punch,Middle Punch,Heavy Punch,Light Kick,Middle Kick,Heavy Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="mshj.zip|msh.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="mshj.03g" crc="261f4091"/>
+        <part name="mshj.04g" crc="61d791c6"/>
+        <part name="msh.05a"  crc="f37539e6"/>
+        <part name="msh.06b"  crc="803e3fa4"/>
+        <part name="msh.07a"  crc="c45f8e27"/>
+        <part name="msh.08a"  crc="9ca6f12c"/>
+        <part name="msh.09a"  crc="82ec27af"/>
+        <part name="msh.10b"  crc="8d931196"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="msh.01" crc="c976e6f9"/>
+        <part name="msh.02" crc="ce67d0d9"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="msh.11m" crc="37ac6d30" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="msh.12m" crc="de092570" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x840000 -->
+        <interleave output="64">
+            <part name="msh.13m" crc="09d14566" map="00000021"/>
+            <part name="msh.15m" crc="ee962057" map="00002100"/>
+            <part name="msh.17m" crc="604ece14" map="00210000"/>
+            <part name="msh.19m" crc="94a731e8" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="msh.14m" crc="4197973e" map="00000021"/>
+            <part name="msh.16m" crc="438da4a0" map="00002100"/>
+            <part name="msh.18m" crc="4db92d94" map="00210000"/>
+            <part name="msh.20m" crc="a2b0c6c0" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x2840000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x2842000 bytes - 41224 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

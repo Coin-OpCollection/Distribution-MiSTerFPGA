@@ -1,0 +1,66 @@
+<misterromdescription>
+    <name>Dungeons &amp; Dragons: Tower of Doom (Japan 940125)</name>
+    <setname>ddtodjr1</setname>
+    <rbf>ddtod_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1993</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>4</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Beat &apos;Em Up</category>
+    <catver>Fighter / 2.5D</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,Item,Select,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>05</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="ddtodjr1.zip|ddtod.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="dadj.03b" crc="87606b85"/>
+        <part name="dadj.04b" crc="24d49575"/>
+        <part name="dadj.05b" crc="56ce51f7"/>
+        <part name="dad.06"   crc="13aa3e56"/>
+        <part name="dad.07"   crc="431cb6dd"/>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="dad.01" crc="3f5e2424"/>
+
+        <!-- qsound - starts at 0x2A0000 -->
+        <interleave output="16">
+            <part name="dad.11m" crc="0c499b67" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="dad.12m" crc="2f0b5a4e" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x6A0000 -->
+        <interleave output="64">
+            <part name="dad.13m" crc="da3cb7d6" map="00000021"/>
+            <part name="dad.15m" crc="92b63172" map="00002100"/>
+            <part name="dad.17m" crc="b98757f5" map="00210000"/>
+            <part name="dad.19m" crc="8121ce46" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="dad.14m" crc="837e6f3f" map="00000021"/>
+            <part name="dad.16m" crc="f0916bdb" map="00002100"/>
+            <part name="dad.18m" crc="cef393ef" map="00210000"/>
+            <part name="dad.20m" crc="8953fe9e" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x12A0000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x12A2000 bytes - 19080 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

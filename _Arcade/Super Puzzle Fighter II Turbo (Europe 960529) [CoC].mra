@@ -1,0 +1,59 @@
+<misterromdescription>
+    <name>Super Puzzle Fighter II Turbo (Europe 960529)</name>
+    <setname>spf2t</setname>
+    <rbf>spf2t_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1996</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Puzzle</category>
+    <catver>Puzzle / Drop</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Rotate Left,Rotate Right,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="spf2t.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="pzfe.03" crc="2af51954"/>
+        <part name="pzf.04"  crc="b80649e2"/>
+
+        <!-- audiocpu - starts at 0x100000 -->
+        <part name="pzf.01" crc="600fb2a3"/>
+        <part name="pzf.02" crc="496076e0"/>
+
+        <!-- qsound - starts at 0x140000 -->
+        <interleave output="16">
+            <part name="pzf.11m" crc="78442743" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="pzf.12m" crc="399d2c7b" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x540000 -->
+        <part repeat="0x800000"> FF </part>
+        <interleave output="64">
+            <part name="pzf.14m" crc="2d4881cb" map="00000021"/>
+            <part name="pzf.16m" crc="4b0fd1be" map="00002100"/>
+            <part name="pzf.18m" crc="e43aac33" map="00210000"/>
+            <part name="pzf.20m" crc="7f536ff1" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1140000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1142000 bytes - 17672 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

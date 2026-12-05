@@ -1,0 +1,61 @@
+<misterromdescription>
+    <name>Mighty! Pang (Europe 001010)</name>
+    <setname>mpang</setname>
+    <rbf>mpang_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>2000</year>
+    <manufacturer>Mitchell (Capcom license)</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Shooter</category>
+    <catver>Shooter / Gallery</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Button 1,-,-,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="mpang.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="mpne.03c" crc="fe16fc9f"/>
+        <part name="mpne.04c" crc="2cc5ec22"/>
+
+        <!-- audiocpu - starts at 0x100000 -->
+        <part name="mpn.01" crc="90c7adb6"/>
+
+        <!-- qsound - starts at 0x120000 -->
+        <interleave output="16">
+            <part name="mpn-simm.05a" crc="318a2e21" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="mpn-simm.05b" crc="5462f4e8" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x520000 -->
+        <interleave output="64">
+            <part name="mpn-simm.01c" crc="388db66b" map="00000001"/>
+            <part name="mpn-simm.01d" crc="aff1b494" map="00000010"/>
+            <part name="mpn-simm.01a" crc="a9c4857b" map="00000100"/>
+            <part name="mpn-simm.01b" crc="f759df22" map="00001000"/>
+            <part name="mpn-simm.03c" crc="dec6b720" map="00010000"/>
+            <part name="mpn-simm.03d" crc="f8774c18" map="00100000"/>
+            <part name="mpn-simm.03a" crc="c2aea4ec" map="01000000"/>
+            <part name="mpn-simm.03b" crc="84d6dc33" map="10000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1520000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1522000 bytes - 21640 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

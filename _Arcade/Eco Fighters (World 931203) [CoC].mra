@@ -1,0 +1,65 @@
+<misterromdescription>
+    <name>Eco Fighters (World 931203)</name>
+    <setname>ecofghtr</setname>
+    <rbf>ecofghtr_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1993</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>World</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Shooter</category>
+    <catver>Shooter / Flying Horizontal</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Rotate CCW,Shot,Rotate CW,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="ecofghtr.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="uece.03" crc="ec2c1137"/>
+        <part name="uece.04" crc="b35f99db"/>
+        <part name="uece.05" crc="d9d42d31"/>
+        <part name="uece.06" crc="9d9771cf"/>
+
+        <!-- audiocpu - starts at 0x200000 -->
+        <part name="uec.01" crc="c235bd15"/>
+
+        <!-- qsound - starts at 0x220000 -->
+        <interleave output="16">
+            <part name="uec.11m" crc="81b25d39" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="uec.12m" crc="27729e52" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x620000 -->
+        <interleave output="64">
+            <part name="uec.13m" crc="dcaf1436" map="00000021"/>
+            <part name="uec.15m" crc="2807df41" map="00002100"/>
+            <part name="uec.17m" crc="8a708d02" map="00210000"/>
+            <part name="uec.19m" crc="de7be0ef" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="uec.14m" crc="1a003558" map="00000021"/>
+            <part name="uec.16m" crc="4ff8a6f9" map="00002100"/>
+            <part name="uec.18m" crc="b167ae12" map="00210000"/>
+            <part name="uec.20m" crc="1064bdc2" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1220000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1222000 bytes - 18568 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

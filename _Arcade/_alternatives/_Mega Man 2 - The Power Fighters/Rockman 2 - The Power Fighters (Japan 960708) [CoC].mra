@@ -1,0 +1,60 @@
+<misterromdescription>
+    <name>Rockman 2: The Power Fighters (Japan 960708)</name>
+    <setname>rockman2j</setname>
+    <rbf>megaman2_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1996</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus Co-op</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,Weapon Change,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="rockman2j.zip|megaman2.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="rm2j.03" crc="dbaa1437"/>
+        <part name="rm2j.04" crc="cf5ba612"/>
+        <part name="rm2.05"  crc="02ee9efc"/>
+
+        <!-- audiocpu - starts at 0x180000 -->
+        <part name="rm2.01a" crc="d18e7859"/>
+        <part name="rm2.02" crc="c463ece0"/>
+
+        <!-- qsound - starts at 0x1C0000 -->
+        <interleave output="16">
+            <part name="rm2.11m" crc="2106174d" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="rm2.12m" crc="546c1636" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x5C0000 -->
+        <part repeat="0x800000"> FF </part>
+        <interleave output="64">
+            <part name="rm2.14m" crc="9b1f00b4" map="00000021"/>
+            <part name="rm2.16m" crc="c2bb0c24" map="00002100"/>
+            <part name="rm2.18m" crc="12257251" map="00210000"/>
+            <part name="rm2.20m" crc="f9b6e786" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x15C0000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x15C2000 bytes - 22280 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

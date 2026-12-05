@@ -1,0 +1,61 @@
+<misterromdescription>
+    <name>Street Fighter Zero (Hispanic 950627)</name>
+    <setname>sfzhr1</setname>
+    <rbf>sfa_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1995</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Hispanic</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Jab Punch,Strong Punch,Fierce Punch,Short Kick,Forward Kick,Roundhouse Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>0B</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="sfzhr1.zip|sfa.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="sfzh.03c" crc="bce635aa"/>
+        <part name="sfz.04a"  crc="5f99e9a5"/>
+        <part name="sfz.05a"  crc="0810544d"/>
+        <part name="sfz.06"   crc="806e8f38"/>
+
+        <!-- audiocpu - starts at 0x200000 -->
+        <part name="sfz.01" crc="ffffec7d"/>
+        <part name="sfz.02" crc="45f46a08"/>
+
+        <!-- qsound - starts at 0x240000 -->
+        <interleave output="16">
+            <part name="sfz.11m" crc="c4b093cd" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfz.12m" crc="8bdbc4b4" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x640000 -->
+        <part repeat="0x800000"> FF </part>
+        <interleave output="64">
+            <part name="sfz.14m" crc="90fefdb3" map="00000021"/>
+            <part name="sfz.16m" crc="5354c948" map="00002100"/>
+            <part name="sfz.18m" crc="41a1e790" map="00210000"/>
+            <part name="sfz.20m" crc="a549df98" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1640000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1642000 bytes - 22792 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

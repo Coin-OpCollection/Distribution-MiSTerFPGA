@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>Armored Warriors (Asia 940920)</name>
+    <setname>armwarar1</setname>
+    <rbf>armwar_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1994</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>3</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Asia</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Beat &apos;Em Up</category>
+    <catver>Fighter / 2.5D</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,Sub Weapons,-,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>08</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="armwarar1.zip|armwar.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="pwga.03a" crc="8d474ab1"/>
+        <part name="pwga.04a" crc="81b5aec7"/>
+        <part name="pwga.05a" crc="2618e819"/>
+        <part name="pwg.06"   crc="87a60ce8"/>
+        <part name="pwg.07"   crc="f7b148df"/>
+        <part name="pwg.08"   crc="cc62823e"/>
+        <part name="pwg.09"   crc="ddc85ca6"/>
+        <part name="pwg.10"   crc="07c4fb28"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="pwg.01" crc="18a5c0e4"/>
+        <part name="pwg.02" crc="c9dfffa6"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="pwg.11m" crc="a78f7433" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="pwg.12m" crc="77438ed0" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x840000 -->
+        <interleave output="64">
+            <part name="pwg.13m" crc="ae8fe08e" map="00000021"/>
+            <part name="pwg.15m" crc="db560f58" map="00002100"/>
+            <part name="pwg.17m" crc="bc475b94" map="00210000"/>
+            <part name="pwg.19m" crc="07439ff7" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="pwg.14m" crc="c3f9ba63" map="00000021"/>
+            <part name="pwg.16m" crc="815b0e7b" map="00002100"/>
+            <part name="pwg.18m" crc="0109c71b" map="00210000"/>
+            <part name="pwg.20m" crc="eb75ffbe" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x1C40000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x1C42000 bytes - 28936 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

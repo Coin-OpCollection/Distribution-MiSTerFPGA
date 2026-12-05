@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>Dungeons &amp; Dragons: Shadow over Mystara (Japan 960206)</name>
+    <setname>ddsomjr2</setname>
+    <rbf>ddsom_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1996</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>4</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Beat &apos;Em Up</category>
+    <catver>Fighter / 2.5D</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Attack,Jump,Magic,Select,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>08</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="ddsomjr2.zip|ddsom.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="dd2j.03b" crc="965d74e5"/>
+        <part name="dd2j.04b" crc="958eb8f3"/>
+        <part name="dd2.05b"  crc="d38571ca"/>
+        <part name="dd2.06b"  crc="6d5a3bbb"/>
+        <part name="dd2.07"   crc="909a0b8b"/>
+        <part name="dd2.08"   crc="e53c4d01"/>
+        <part name="dd2.09"   crc="5f86279f"/>
+        <part name="dd2.10"   crc="ad954c26"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="dd2.01" crc="99d657e5"/>
+        <part name="dd2.02" crc="117a3824"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="dd2.11m" crc="98d0c325" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="dd2.12m" crc="5ea2e7fa" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0x840000 -->
+        <interleave output="64">
+            <part name="dd2.13m" crc="a46b4e6e" map="00000021"/>
+            <part name="dd2.15m" crc="d5fc50fc" map="00002100"/>
+            <part name="dd2.17m" crc="837c0867" map="00210000"/>
+            <part name="dd2.19m" crc="bb0ec21c" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="dd2.14m" crc="6d824ce2" map="00000021"/>
+            <part name="dd2.16m" crc="79682ae5" map="00002100"/>
+            <part name="dd2.18m" crc="acddd149" map="00210000"/>
+            <part name="dd2.20m" crc="117fb0c0" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x2040000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x2042000 bytes - 33032 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

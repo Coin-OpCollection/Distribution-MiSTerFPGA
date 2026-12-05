@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>Marvel Vs. Capcom: Clash of Super Heroes (Brazil 980123)</name>
+    <setname>mvscb</setname>
+    <rbf>mvsc_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1998</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Brazil</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Light Punch,Middle Punch,Heavy Punch,Light Kick,Middle Kick,Heavy Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>09</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="mvscb.zip|mvsc.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="mvcb.03a" crc="7155953b"/>
+        <part name="mvcb.04a" crc="fb117d0e"/>
+        <part name="mvc.05a"  crc="2d8c8e86"/>
+        <part name="mvc.06a"  crc="8528e1f5"/>
+        <part name="mvc.07"   crc="c3baa32b"/>
+        <part name="mvc.08"   crc="bc002fcd"/>
+        <part name="mvc.09"   crc="c67b26df"/>
+        <part name="mvc.10"   crc="0fdd1e26"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="mvc.01" crc="41629e95"/>
+        <part name="mvc.02" crc="963abf6b"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="mvc.11m" crc="850fe663" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="mvc.12m" crc="7ccb1896" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0xC40000 -->
+        <interleave output="64">
+            <part name="mvc.13m" crc="fa5f74bc" map="00000021"/>
+            <part name="mvc.15m" crc="71938a8f" map="00002100"/>
+            <part name="mvc.17m" crc="92741d07" map="00210000"/>
+            <part name="mvc.19m" crc="bcb72fc6" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="mvc.14m" crc="7f1df4e4" map="00000021"/>
+            <part name="mvc.16m" crc="90bd3203" map="00002100"/>
+            <part name="mvc.18m" crc="67aaf727" map="00210000"/>
+            <part name="mvc.20m" crc="8b0bade8" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x2C40000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

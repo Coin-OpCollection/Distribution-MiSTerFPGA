@@ -1,0 +1,70 @@
+<misterromdescription>
+    <name>Street Fighter Zero 3 (Japan 980629)</name>
+    <setname>sfz3jr2</setname>
+    <rbf>sfa3_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1998</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System II Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Jab Punch,Strong Punch,Fierce Punch,Short Kick,Forward Kick,Roundhouse Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>09</part>
+    </rom>
+
+    <nvram index="2" size="129"/>
+
+    <rom index="0" zip="sfz3jr2.zip|sfa3.zip|qsound.zip" md5="None" address="0x30000000">
+        <!-- maincpu - starts at 0x000000 -->
+        <part name="sz3j.03" crc="f7cb4b13"/>
+        <part name="sz3j.04" crc="0846c29d"/>
+        <part name="sz3.05"  crc="9b21518a"/>
+        <part name="sz3.06"  crc="e7a6c3a7"/>
+        <part name="sz3.07"  crc="ec4c0cfd"/>
+        <part name="sz3.08"  crc="5c7e7240"/>
+        <part name="sz3.09"  crc="c5589553"/>
+        <part name="sz3.10"  crc="a9717252"/>
+
+        <!-- audiocpu - starts at 0x400000 -->
+        <part name="sz3.01" crc="de810084"/>
+        <part name="sz3.02" crc="72445dc4"/>
+
+        <!-- qsound - starts at 0x440000 -->
+        <interleave output="16">
+            <part name="sz3.11m" crc="1c89eed1" map="12"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sz3.12m" crc="f392b13a" map="12"/>
+        </interleave>
+
+        <!-- gfx - starts at 0xC40000 -->
+        <interleave output="64">
+            <part name="sz3.13m" crc="0f7a60d9" map="00000021"/>
+            <part name="sz3.15m" crc="8e933741" map="00002100"/>
+            <part name="sz3.17m" crc="d6e98147" map="00210000"/>
+            <part name="sz3.19m" crc="f31a728a" map="21000000"/>
+        </interleave>
+        <interleave output="64">
+            <part name="sz3.14m" crc="5ff98297" map="00000021"/>
+            <part name="sz3.16m" crc="52b5bdee" map="00002100"/>
+            <part name="sz3.18m" crc="40631ed5" map="00210000"/>
+            <part name="sz3.20m" crc="763409b4" map="21000000"/>
+        </interleave>
+
+        <!-- dsp - starts at 0x2C40000 -->
+        <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>
