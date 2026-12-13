@@ -1,0 +1,92 @@
+<misterromdescription>
+    <name>JoJo no Kimyou na Bouken (Japan 990128, NO CD)</name>
+    <setname>jojon</setname>
+    <rbf>jojo_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1998</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+    <platform>Capcom CP System III Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Light,Medium,Strong,Stand,-,-,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="jojon.zip|jojo.zip" md5="None" address="0x30000000">
+        <!-- bios - starts at 0x0000000 -->
+        <part name="jojo_asia_nocd.29f400.u2" crc="05b4f953"/>
+
+        <!-- simm1 - starts at 0x0080000 -->
+        <interleave output="32">
+            <part name="jojo-simm1.0" crc="9516948b" map="0001"/>
+            <part name="jojo-simm1.1" crc="a847848d" map="0010"/>
+            <part name="jojo-simm1.2" crc="853e8846" map="0100"/>
+            <part name="jojo-simm1.3" crc="c04fe00e" map="1000"/>
+        </interleave>
+
+        <!-- simm2 - starts at 0x0880000 -->
+        <interleave output="32">
+            <part name="jojo-simm2.0" crc="e1a4b3c8" map="0001"/>
+            <part name="jojo-simm2.1" crc="189cef95" map="0010"/>
+            <part name="jojo-simm2.2" crc="47db5ec6" map="0100"/>
+            <part name="jojo-simm2.3" crc="e3d3a155" map="1000"/>
+        </interleave>
+
+        <!-- simm3 - starts at 0x1080000 -->
+        <interleave output="16">
+            <part name="jojo-simm3.0" crc="de7fc9c1" map="10"/>
+            <part name="jojo-simm3.1" crc="43d053d3" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm3.2" crc="2ffd7fa5" map="10"/>
+            <part name="jojo-simm3.3" crc="4da4985b" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm3.4" crc="fde98d72" map="10"/>
+            <part name="jojo-simm3.5" crc="edb2a266" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm3.6" crc="be7cf319" map="10"/>
+            <part name="jojo-simm3.7" crc="56fe1a9f" map="01"/>
+        </interleave>
+
+        <!-- simm4 - starts at 0x2080000 -->
+        <interleave output="16">
+            <part name="jojo-simm4.0" crc="c4e7bf68" map="10"/>
+            <part name="jojo-simm4.1" crc="b62b2719" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm4.2" crc="18d15809" map="10"/>
+            <part name="jojo-simm4.3" crc="9af0ad79" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm4.4" crc="4124c1f0" map="10"/>
+            <part name="jojo-simm4.5" crc="5e001fd1" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="jojo-simm4.6" crc="9affa23b" map="10"/>
+            <part name="jojo-simm4.7" crc="2511572a" map="01"/>
+        </interleave>
+
+        <!-- simm5 - starts at 0x3080000 -->
+        <interleave output="16">
+            <part name="jojo-simm5.0" crc="797615fc" map="10"/>
+            <part name="jojo-simm5.1" crc="734fd162" map="01"/>
+        </interleave>
+        <!-- Total 0x3480000 bytes - 53760 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

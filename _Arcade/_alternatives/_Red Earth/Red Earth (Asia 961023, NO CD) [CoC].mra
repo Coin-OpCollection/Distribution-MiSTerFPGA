@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Red Earth (Asia 961023, NO CD)</name>
+    <setname>redearthnr1</setname>
+    <rbf>redearth_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1996</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Asia</region>
+    <platform>Capcom CP System III Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Light Punch,Medium Punch,Strong Punch,Light Kick,Medium Kick,Strong Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>0A</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="redearthnr1.zip|redearthn.zip|redearth.zip" md5="None" address="0x30000000">
+        <!-- bios - starts at 0x0000000 -->
+        <part name="redearth_asia_nocd.29f400.u2" crc="7a4f0851"/>
+
+        <!-- simm1 - starts at 0x0080000 -->
+        <interleave output="32">
+            <part name="redearthr1-simm1.0" crc="65bac346" map="0001"/>
+            <part name="redearthr1-simm1.1" crc="a8ec4aae" map="0010"/>
+            <part name="redearthr1-simm1.2" crc="2caf8995" map="0100"/>
+            <part name="redearthr1-simm1.3" crc="13ebc21d" map="1000"/>
+        </interleave>
+
+        <!-- simm2 - starts at 0x0880000 -->
+        <part repeat="0x800000">FF</part>
+
+        <!-- simm3 - starts at 0x1080000 -->
+        <interleave output="16">
+            <part name="redearth-simm3.0" crc="83350cc5" map="10"/>
+            <part name="redearth-simm3.1" crc="56734de6" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm3.2" crc="800ea0f1" map="10"/>
+            <part name="redearth-simm3.3" crc="97e9146c" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm3.4" crc="0cb1d648" map="10"/>
+            <part name="redearth-simm3.5" crc="7a1099f0" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm3.6" crc="aeff8f54" map="10"/>
+            <part name="redearth-simm3.7" crc="f770acd0" map="01"/>
+        </interleave>
+
+        <!-- simm4 - starts at 0x2080000 -->
+        <interleave output="16">
+            <part name="redearth-simm4.0" crc="301e56f2" map="10"/>
+            <part name="redearth-simm4.1" crc="2048e103" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm4.2" crc="c9433455" map="10"/>
+            <part name="redearth-simm4.3" crc="c02171a8" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm4.4" crc="2ddbf276" map="10"/>
+            <part name="redearth-simm4.5" crc="fea820a6" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="redearth-simm4.6" crc="c7528df1" map="10"/>
+            <part name="redearth-simm4.7" crc="2449cf3b" map="01"/>
+        </interleave>
+
+        <!-- simm5 - starts at 0x3080000 -->
+        <interleave output="16">
+            <part name="redearth-simm5.0" crc="424451b9" map="10"/>
+            <part name="redearth-simm5.1" crc="9b8cb56b" map="01"/>
+        </interleave>
+        <!-- Total 0x3480000 bytes - 53760 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>

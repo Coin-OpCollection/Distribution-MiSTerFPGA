@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Street Fighter III: New Generation (Brazil 970204, NO CD)</name>
+    <setname>sfiiin</setname>
+    <rbf>sfiii_mister</rbf>
+    <mameversion>0286</mameversion>
+    <year>1997</year>
+    <manufacturer>Capcom</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Brazil</region>
+    <platform>Capcom CP System III Hardware</platform>
+    <category>Fighter</category>
+    <catver>Fighter / Versus</catver>
+    <t_status>beta</t_status>
+
+    <buttons names="Jab Punch,Strong Punch,Fierce Punch,Short Kick,Forward Kick,Roundhouse Kick,Start,Coin,Pause" default="A,B,X,Y,L,R,Start,Select,-" count="6"/>
+
+    <rom index="1">
+        <part>05</part>
+    </rom>
+
+    <nvram index="2" size="128"/>
+
+    <rom index="0" zip="sfiiin.zip|sfiii.zip" md5="None" address="0x30000000">
+        <!-- bios - starts at 0x0000000 -->
+        <part name="sfiii_asia_nocd.29f400.u2" crc="ca2b715f"/>
+
+        <!-- simm1 - starts at 0x0080000 -->
+        <interleave output="32">
+            <part name="sfiii-simm1.0" crc="cfc9e45a" map="0001"/>
+            <part name="sfiii-simm1.1" crc="57920546" map="0010"/>
+            <part name="sfiii-simm1.2" crc="0d8f2680" map="0100"/>
+            <part name="sfiii-simm1.3" crc="ea4ca054" map="1000"/>
+        </interleave>
+
+        <!-- simm2 - starts at 0x0880000 -->
+        <part repeat="0x800000">FF</part>
+
+        <!-- simm3 - starts at 0x1080000 -->
+        <interleave output="16">
+            <part name="sfiii-simm3.0" crc="080b3bd3" map="10"/>
+            <part name="sfiii-simm3.1" crc="5c356f2f" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm3.2" crc="f9c97a45" map="10"/>
+            <part name="sfiii-simm3.3" crc="09de3ead" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm3.4" crc="7dd7e1f3" map="10"/>
+            <part name="sfiii-simm3.5" crc="47a03a3a" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm3.6" crc="e9eb7a26" map="10"/>
+            <part name="sfiii-simm3.7" crc="7f44395c" map="01"/>
+        </interleave>
+
+        <!-- simm4 - starts at 0x2080000 -->
+        <interleave output="16">
+            <part name="sfiii-simm4.0" crc="9ac080fc" map="10"/>
+            <part name="sfiii-simm4.1" crc="6e2c4c94" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm4.2" crc="8afc22d4" map="10"/>
+            <part name="sfiii-simm4.3" crc="9f3873b8" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm4.4" crc="166b3c97" map="10"/>
+            <part name="sfiii-simm4.5" crc="e5ea2547" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="sfiii-simm4.6" crc="e85b9fdd" map="10"/>
+            <part name="sfiii-simm4.7" crc="362c01b7" map="01"/>
+        </interleave>
+
+        <!-- simm5 - starts at 0x3080000 -->
+        <interleave output="16">
+            <part name="sfiii-simm5.0" crc="9bc108b2" map="10"/>
+            <part name="sfiii-simm5.1" crc="c6f1c066" map="01"/>
+        </interleave>
+        <!-- Total 0x3480000 bytes - 53760 kBytes -->
+    </rom>
+
+    <rom index="37" zip="coinopkey.zip" md5="None">
+        <part name="coinop.key"/>
+    </rom>
+</misterromdescription>
